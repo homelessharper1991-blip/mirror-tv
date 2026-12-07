@@ -11,7 +11,16 @@
 3. Also install **AirScreen** on the Onn now as a backup.
 4. Test once at home (steps below) so you know it works before you go offline.
 
-## Every time, fully offline
+## Every time, fully offline: with Flowshare (PhoneNet) - recommended
+No Wi-Fi router and no mobile data needed. Wi-Fi only has to be switched ON (not connected).
+1. Phone: Flowshare > Share, mode **Automatic** (uses Wi-Fi Direct). Do NOT use USB-only mode:
+   the mirror needs the Wi-Fi Direct link.
+2. Onn: Flowshare > Receive, enter the 8-digit code. Wait until it says connected.
+3. Onn: open **MirrorReceiver** (Home button > apps; Flowshare keeps running).
+4. Phone: **MirrorSender** > **Start WiFi (auto-find TV)** > allow screen recording.
+   If "TV not found": type the TV's address, `192.168.49.` + the number Flowshare shows for the TV, and tap Start (typed IP).
+
+## Every time, fully offline: with the normal phone hotspot (backup)
 1. Phone: turn on **Mobile hotspot** (works with no data; pick 5 GHz if offered).
 2. Onn: Settings > Network > join the phone's hotspot. "No internet" is fine.
 3. Onn: open **MirrorReceiver**. It starts listening by itself (black screen).
