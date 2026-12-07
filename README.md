@@ -35,3 +35,10 @@ Lowest lag and most reliable. (Pad-into-TV in this app only does taps, not good 
 
 ## Expect
 About 100-200 ms delay, 720p 30 fps. Fine for Wind Waker.
+
+## Updating later (no internet needed)
+You only ever update the **phone** app. The phone app carries the newest TV app inside it.
+When the phone connects to the TV (Start WiFi), it checks the TV's version; if the TV is older,
+it sends the new TV app over the hotspot and the TV shows an **Install** prompt. Press Install.
+The first time, the TV asks to allow "MirrorReceiver" to install apps: say Allow.
+(USB mode: also forward port 50126 the same way as 50123/50124.)
